@@ -16,9 +16,3 @@ The full repository will be fully updated **prior to the manuscript's final deci
 ## Citation
 If you find this work relevant to your research, please cite our paper once published:
 ```bibtex
-@article{wang2026wdgnnet,
-  title={WDGN-Net: Strip Convolution and Dual-Branch Network for Wheat Head Detection and Counting in Complex Field Environments},
-  author={Wang, Jiankun and [Co-author Names]},
-  journal={Computers and Electronics in Agriculture},
-  year={2026}
-}
